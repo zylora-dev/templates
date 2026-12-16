@@ -9,6 +9,7 @@ Official starting points for [Zylora](https://zylora.dev) serverless GPU functio
 | [`vllm`](vllm) | OpenAI-compatible chat API served by vLLM | container | Hacker |
 | [`embeddings`](embeddings) | OpenAI-compatible embeddings (Text Embeddings Inference) | container | Hacker |
 | [`whisper`](whisper) | Speech to text with faster-whisper | function | Free |
+| [`image`](image) | Image generation with Stable Diffusion XL | function | Free |
 
 ## Use one
 
